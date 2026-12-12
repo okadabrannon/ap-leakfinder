@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ap-leakfinder"
+version = "0.1.0"
+description = "Find money leaking out of accounts payable: duplicate payments, PO overbilling, unreceived goods and vendor fraud flags."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Brannon Okada", email = "okadabrannon@gmail.com" }]
+requires-python = ">=3.10"
+dependencies = ["duckdb>=1.0", "pandas>=2.0", "openpyxl>=3.1"]
+keywords = ["accounts-payable", "audit", "duplicate-payments", "recovery-audit", "fraud-detection", "duckdb"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+leakfinder = "leakfinder.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/okadabrannon/ap-leakfinder"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

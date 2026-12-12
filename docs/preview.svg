@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="470" viewBox="0 0 960 470" font-family="Segoe UI,Inter,Helvetica,Arial,sans-serif">
+<defs><radialGradient id="g1" cx="90%" cy="0%" r="70%"><stop offset="0" stop-color="#10b981" stop-opacity=".3"/><stop offset="1" stop-color="#10b981" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2" cx="0%" cy="25%" r="60%"><stop offset="0" stop-color="#fbbf24" stop-opacity=".14"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0"/></radialGradient>
+<linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#34d399"/><stop offset="1" stop-color="#fbbf24"/></linearGradient></defs>
+<rect width="960" height="470" rx="18" fill="#060a14"/><rect width="960" height="470" rx="18" fill="url(#g1)"/><rect width="960" height="470" rx="18" fill="url(#g2)"/>
+<rect x="32" y="30" width="44" height="44" rx="13" fill="#34d399" fill-opacity=".12" stroke="#ffffff" stroke-opacity=".1"/>
+<path d="M41 64 L50.5 47 L55.5 54.5 L59.5 48.5 L69 64 Z" fill="url(#lg)"/>
+<text x="90" y="46" fill="#34d399" font-size="11" font-weight="600" letter-spacing="2">BLUE PEAK INTELLIGENCE</text>
+<text x="90" y="72" fill="#ffffff" font-size="24" font-weight="700">Accounts Payable Leak Audit</text>
+<rect x="32" y="100" width="141" height="84" rx="14" fill="#ffffff" fill-opacity=".04" stroke="#ffffff" stroke-opacity=".08"/>
+<text x="46" y="124" fill="#8b97b3" font-size="9.5" letter-spacing="1">SPEND REVIEWED</text>
+<text x="46" y="160" fill="#e8edf7" font-size="21" font-weight="700">$28.9M</text>
+<rect x="183" y="100" width="141" height="84" rx="14" fill="#ffffff" fill-opacity=".04" stroke="#ffffff" stroke-opacity=".08"/>
+<text x="197" y="124" fill="#8b97b3" font-size="9.5" letter-spacing="1">RECOVERABLE</text>
+<text x="197" y="160" fill="#34d399" font-size="22" font-weight="700">$313,859</text>
+<rect x="334" y="100" width="141" height="84" rx="14" fill="#ffffff" fill-opacity=".04" stroke="#ffffff" stroke-opacity=".08"/>
+<text x="348" y="124" fill="#8b97b3" font-size="9.5" letter-spacing="1">% OF SPEND</text>
+<text x="348" y="160" fill="#34d399" font-size="22" font-weight="700">1.09%</text>
+<rect x="485" y="100" width="141" height="84" rx="14" fill="#ffffff" fill-opacity=".04" stroke="#ffffff" stroke-opacity=".08"/>
+<text x="499" y="124" fill="#8b97b3" font-size="9.5" letter-spacing="1">NEEDS REVIEW</text>
+<text x="499" y="160" fill="#fbbf24" font-size="22" font-weight="700">$104,234</text>
+<rect x="636" y="100" width="141" height="84" rx="14" fill="#ffffff" fill-opacity=".04" stroke="#ffffff" stroke-opacity=".08"/>
+<text x="650" y="124" fill="#8b97b3" font-size="9.5" letter-spacing="1">CONTROL FLAGS</text>
+<text x="650" y="160" fill="#a78bfa" font-size="22" font-weight="700">12</text>
+<rect x="787" y="100" width="141" height="84" rx="14" fill="#ffffff" fill-opacity=".04" stroke="#ffffff" stroke-opacity=".08"/>
+<text x="801" y="124" fill="#8b97b3" font-size="9.5" letter-spacing="1">FINDINGS</text>
+<text x="801" y="160" fill="#e8edf7" font-size="22" font-weight="700">86</text>
+<rect x="32" y="198" width="250" height="244" rx="14" fill="#ffffff" fill-opacity=".04" stroke="#ffffff" stroke-opacity=".08"/>
+<text x="48" y="224" fill="#8b97b3" font-size="12" font-weight="600">Money you can recover</text>
+<text x="48" y="292" fill="#34d399" font-size="40" font-weight="800">$313,859</text>
+<text x="48" y="318" fill="#8b97b3" font-size="12">1.09% of spend leaked to vendors</text>
+<text x="48" y="360" fill="#5b6684" font-size="11">Duplicate payments, PO overbilling</text>
+<text x="48" y="376" fill="#5b6684" font-size="11">and goods never received, each with</text>
+<text x="48" y="392" fill="#5b6684" font-size="11">the evidence to request a credit.</text>
+<rect x="294" y="198" width="634" height="244" rx="14" fill="#ffffff" fill-opacity=".04" stroke="#ffffff" stroke-opacity=".08"/>
+<text x="310" y="224" fill="#8b97b3" font-size="12" font-weight="600">Where the money is leaking</text>
+<circle cx="314" cy="246" r="4" fill="#34d399"/>
+<text x="326" y="250" fill="#e8edf7" font-size="12">Exact duplicate payment</text>
+<rect x="544" y="241" width="250" height="8" rx="4" fill="#ffffff" fill-opacity=".06"/>
+<rect x="544" y="241" width="250" height="8" rx="4" fill="#34d399"/>
+<text x="912" y="250" text-anchor="end" fill="#e8edf7" font-size="12" font-weight="600">$116,308</text>
+<circle cx="314" cy="272" r="4" fill="#34d399"/>
+<text x="326" y="276" fill="#e8edf7" font-size="12">Duplicate (reformatted invoice #)</text>
+<rect x="544" y="267" width="250" height="8" rx="4" fill="#ffffff" fill-opacity=".06"/>
+<rect x="544" y="267" width="213" height="8" rx="4" fill="#34d399"/>
+<text x="912" y="276" text-anchor="end" fill="#e8edf7" font-size="12" font-weight="600">$99,217</text>
+<circle cx="314" cy="298" r="4" fill="#34d399"/>
+<text x="326" y="302" fill="#e8edf7" font-size="12">Likely duplicate (keying error)</text>
+<rect x="544" y="293" width="250" height="8" rx="4" fill="#ffffff" fill-opacity=".06"/>
+<rect x="544" y="293" width="101" height="8" rx="4" fill="#34d399"/>
+<text x="912" y="302" text-anchor="end" fill="#e8edf7" font-size="12" font-weight="600">$46,876</text>
+<circle cx="314" cy="324" r="4" fill="#34d399"/>
+<text x="326" y="328" fill="#e8edf7" font-size="12">Billed above PO price</text>
+<rect x="544" y="319" width="250" height="8" rx="4" fill="#ffffff" fill-opacity=".06"/>
+<rect x="544" y="319" width="48" height="8" rx="4" fill="#34d399"/>
+<text x="912" y="328" text-anchor="end" fill="#e8edf7" font-size="12" font-weight="600">$22,300</text>
+<circle cx="314" cy="350" r="4" fill="#34d399"/>
+<text x="326" y="354" fill="#e8edf7" font-size="12">Duplicate across vendor records</text>
+<rect x="544" y="345" width="250" height="8" rx="4" fill="#ffffff" fill-opacity=".06"/>
+<rect x="544" y="345" width="32" height="8" rx="4" fill="#34d399"/>
+<text x="912" y="354" text-anchor="end" fill="#e8edf7" font-size="12" font-weight="600">$14,999</text>
+<circle cx="314" cy="376" r="4" fill="#34d399"/>
+<text x="326" y="380" fill="#e8edf7" font-size="12">Billed for goods not received</text>
+<rect x="544" y="371" width="250" height="8" rx="4" fill="#ffffff" fill-opacity=".06"/>
+<rect x="544" y="371" width="30" height="8" rx="4" fill="#34d399"/>
+<text x="912" y="380" text-anchor="end" fill="#e8edf7" font-size="12" font-weight="600">$14,158</text>
+<circle cx="314" cy="402" r="4" fill="#fbbf24"/>
+<text x="326" y="406" fill="#e8edf7" font-size="12">Possible duplicate (same amount)</text>
+<rect x="544" y="397" width="250" height="8" rx="4" fill="#ffffff" fill-opacity=".06"/>
+<rect x="544" y="397" width="224" height="8" rx="4" fill="#fbbf24"/>
+<text x="912" y="406" text-anchor="end" fill="#e8edf7" font-size="12" font-weight="600">$104,234</text>
+</svg>
