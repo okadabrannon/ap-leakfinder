@@ -97,7 +97,7 @@ render_html(res, "out/report.html")
 
 ## Want this run on your payables?
 
-Built by **Brannon Okada** of **Blue Peak Intelligence**: 9 years in inventory control and audit, now applying the same discipline to accounts payable for small and mid-size businesses.
+Built by **Brannon Okada** of **Blue Peak Intelligence**: 8+ years in inventory control and audit, now applying the same discipline to accounts payable for small and mid-size businesses.
 
 📧 okadabrannon@gmail.com
 
